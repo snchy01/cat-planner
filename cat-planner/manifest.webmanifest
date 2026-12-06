@@ -1,0 +1,2 @@
+{ "name": "CAT 99.9 Arena", "short_name": "CAT Arena", "start_url": "/", "display": "standalone", "background_color": "#0f2540", "theme_color": "#0f2540",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }] }
